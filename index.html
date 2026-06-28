@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NCA | Nhôm Tiêu Chuẩn Châu Âu</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js" defer></script>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <div class="logo" onclick="document.getElementById('hero').scrollIntoView({ behavior: 'smooth' })">
+        <div class="logo-circle">
+          <img src="./img/nca_logo.png" alt="Logo">
+        </div>
+        <div>
+          <div class="logo-text" id="logo-text">Công ty TNHH</div>
+          <div class="logo-sub" id="logo-sub">Nhôm Châu Âu</div>
+        </div>
+      </div>
+
+      <div class="desktop-nav">
+        <a href="#hero" class="nav-link" onclick="smoothScrollTo('#hero')">Trang chủ</a>
+        <a href="#about" class="nav-link" onclick="smoothScrollTo('#about')">Giới thiệu</a>
+
+        <div class="nav-item">
+          <a href="#products" class="nav-link" onclick="smoothScrollTo('#products')">
+            Sản phẩm <span class="arrow-down">▾</span>
+          </a>
+          <div class="dropdown-menu">
+            <a href="#products" class="dropdown-item" onclick="smoothScrollTo('#products')">Hệ ClassA</a>
+            <a href="#products" class="dropdown-item" onclick="smoothScrollTo('#products')">Hệ phổ thông</a>
+            <a href="#products" class="dropdown-item" onclick="smoothScrollTo('#products')">Phụ kiện cửa</a>
+            <a href="#products" class="dropdown-item" onclick="smoothScrollTo('#products')">Khóa điện tử</a>
+          </div>
+        </div>
+
+        <a href="#projects" class="nav-link" onclick="smoothScrollTo('#projects')">Dự án</a>
+        <a href="#technology" class="nav-link" onclick="smoothScrollTo('#technology')">Công nghệ</a>
+        <a href="#news" class="nav-link" onclick="smoothScrollTo('#news')">Tin tức</a>
+        <a href="#contact" class="nav-link" onclick="smoothScrollTo('#contact')">Liên hệ</a>
+
+        <a href="tel:0964728822" class="btn-primary btn-nav-phone">
+          📞 0964 728 822
+        </a>
+      </div>
+
+      <button id="hamburger" class="hamburger" aria-label="Mở menu">☰</button>
+    </div>
+
+    <div id="mobile-menu" class="mobile-menu">
+      <a href="#hero" onclick="smoothScrollTo('#hero')">Trang chủ</a>
+      <a href="#about" onclick="smoothScrollTo('#about')">Giới thiệu</a>
+      <a href="#products" onclick="smoothScrollTo('#products')">Sản phẩm</a>
+      <a href="#projects" onclick="smoothScrollTo('#projects')">Dự án</a>
+      <a href="#technology" onclick="smoothScrollTo('#technology')">Công nghệ</a>
+      <a href="#news" onclick="smoothScrollTo('#news')">Tin tức</a>
+      <a href="#contact" onclick="smoothScrollTo('#contact')">Liên hệ</a>
+      <a href="tel:0964728822" class="mobile-phone-link">📞 0964 728 822</a>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+<section id="hero" class="hero-section">
+  <div class="hero-bg"></div>
+  <div class="hero-accent-circle-1"></div>
+  <div class="hero-accent-circle-2"></div>
+  <div class="hero-accent-line"></div>
+
+  <div class="hero-bar bar-1"></div>
+  <div class="hero-bar bar-2"></div>
+  <div class="hero-bar bar-3"></div>
+  <div class="hero-bar bar-4"></div>
+
+  <div class="hero-container">
+    <div class="hero-layout-wrapper">
+      
+      <div class="hero-content">
+        <h1 class="hero-title">
+          NCA ALUMINIUM<br>
+          <span class="text-gold">Cho Mọi Công Trình</span><br>
+          
+        </h1>
+
+        <p class="hero-desc">
+          NCA Aluminium chuyên sản xuất và cung cấp các giải pháp nhôm xây dựng,
+          nhôm công nghiệp và nhôm trang trí chất lượng cao, đáp ứng nhu cầu đa dạng
+          đủ các công trình dân dụng, thương mại và công nghiệp trên toàn quốc.
+        </p>
+
+        <div class="trust-badges">
+          <div class="badge-item">
+            <div class="badge-check">✓</div>
+            <span>ISO 9001:2015</span>
+          </div>
+          <div class="badge-item">
+            <div class="badge-check">✓</div>
+            <span>Tiêu chuẩn EU</span>
+          </div>
+          <div class="badge-item">
+            <div class="badge-check">✓</div>
+            <span>Bảo hành 10 năm</span>
+          </div>
+        </div>
+      </div> <div class="hero-float">
+        <video class="hero-video" autoplay loop muted playsinline>
+          <source src="./img/ncavideo.mp4" type="video/mp4">
+          Trình duyệt của bạn không hỗ trợ video.
+        </video>
+      </div>
+    </div> </div>
+</section>
+
+  <!-- STATS SECTION -->
+  <section class="stats-section">
+    <div class="anim-section stats-container">
+      <div class="stats-grid">
+        <div class="stats-item border-right">
+          <div class="stats-number">8+</div>
+          <div class="stats-label">Năm kinh nghiệm</div>
+        </div>
+        <div class="stats-item border-right">
+          <div class="stats-number">20.000</div>
+          <div class="stats-label">Tấn/năm sản xuất</div>
+        </div>
+        <div class="stats-item border-right">
+          <div class="stats-number">1.000</div>
+          <div class="stats-label">m² nhà máy</div>
+        </div>
+        <div class="stats-item">
+          <div class="stats-number">10.000+</div>
+          <div class="stats-label">Khách hàng tin dùng</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section id="about" class="about-section">
+    <div class="container-1200">
+      <div class="anim-section section-header">
+        <div class="section-tag">Về chúng tôi</div>
+        <h2 class="section-title contact-title">Nhà máy sản xuất nhôm<br>công nghệ hiện đại</h2>
+        <p class="section-desc">Dây chuyền sản xuất hiện đại với công nghệ nhập khẩu đồng bộ, năng lực sản xuất đùn ép và sơn tĩnh điện đạt trên 20.000 tấn/năm mỗi dây chuyền, đáp ứng mọi yêu cầu khắt khe của dự án.</p>
+      </div>
+
+      <div class="about-inner anim-section">
+        <div class="about-visual">
+          <div class="about-img-wrap">
+            <img src="./img/nhamay.jpg" alt="Nhà máy NCA" class="about-img">
+          </div>
+          <div class="about-floating-badge">
+            <div class="badge-num">8+</div>
+            <div class="badge-txt">Năm kinh nghiệm</div>
+          </div>
+        </div>
+
+        <div class="about-content-list">
+          <div class="about-feature-item">
+            <div class="feature-icon">🏆</div>
+            <div>
+              <div class="feature-title">Tiêu chuẩn ISO 9001:2015</div>
+              <div class="feature-desc">Toàn bộ quy trình sản xuất được kiểm soát theo tiêu chuẩn quản lý chất lượng quốc tế.</div>
+            </div>
+          </div>
+          <div class="about-feature-item">
+            <div class="feature-icon">⚙️</div>
+            <div>
+              <div class="feature-title">Công nghệ đùn ép hiện đại</div>
+              <div class="feature-desc">Dây chuyền đùn ép nhôm nhập khẩu châu Âu, đảm bảo độ chính xác kỹ thuật cao nhất.</div>
+            </div>
+          </div>
+          <div class="about-feature-item">
+            <div class="feature-icon">🎨</div>
+            <div>
+              <div class="feature-title">Xử lý bề mặt đa dạng</div>
+              <div class="feature-desc">Sơn tĩnh điện, anodize, sơn gỗ – hàng trăm màu sắc và vân bề mặt để lựa chọn.</div>
+            </div>
+          </div>
+          <div class="about-feature-item">
+            <div class="feature-icon">🌍</div>
+            <div>
+              <div class="feature-title">Chuẩn mực châu Âu</div>
+              <div class="feature-desc">Sản phẩm đạt tiêu chuẩn EU, được kiểm nghiệm độ bền cơ học và chống ăn mòn.</div>
+            </div>
+          </div>
+          <button class="btn-primary margin-top-8" onclick="smoothScrollTo('#contact')">Liên hệ tư vấn</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<!-- PRODUCTS SECTION -->
+<section id="products" class="products-section">
+  <div class="container-1200">
+    <div class="anim-section section-header">
+      <div class="section-tag">Sản phẩm</div>
+      <h2 class="section-title text-dark">Sản phẩm cho mọi<br>công trình xây dựng</h2>
+      <p class="section-desc max-width-500">Đa dạng hệ thống nhôm từ dân dụng đến công nghiệp, đáp ứng mọi yêu cầu thiết kế và kỹ thuật.</p>
+    </div>
+
+    <div class="products-grid">
+      <!-- 1 -->
+      <div class="anim-section product-card" data-index="0">
+        <div class="product-card-top"><div class="product-icon">🏗️</div></div>
+        <h3 class="product-title">Hệ nhôm NCA XF 55 - 87 - 93</h3>
+        <p class="product-desc">Giải pháp nhôm hệ tiêu chuẩn cao cấp.</p>
+      </div>
+      <!-- 2 -->
+      <div class="anim-section product-card" data-index="1">
+        <div class="product-card-top"><div class="product-icon">📐</div></div>
+        <h3 class="product-title">Hệ nhôm vát cạnh 55</h3>
+        <p class="product-desc">Thiết kế vát cạnh tối ưu thẩm mỹ.</p>
+      </div>
+      <!-- 3 -->
+      <div class="anim-section product-card" data-index="2">
+        <div class="product-card-top"><div class="product-icon">🔄</div></div>
+        <h3 class="product-title">Hệ nhôm cửa trượt quay</h3>
+        <p class="product-desc">Cửa đa năng, linh hoạt cho không gian.</p>
+      </div>
+      <!-- 4 -->
+      <div class="anim-section product-card" data-index="3">
+        <div class="product-card-top"><div class="product-icon">🚪</div></div>
+        <h3 class="product-title">Hệ cửa thủy lực khung nhôm NCA</h3>
+        <p class="product-desc">Sự kết hợp bền bỉ và sang trọng.</p>
+      </div>
+      <!-- 5 -->
+      <div class="anim-section product-card" data-index="4">
+        <div class="product-card-top"><div class="product-icon">🏢</div></div>
+        <h3 class="product-title">Hệ nhôm NCA Việt Pháp 4400 - 450 - 2600 - 48</h3>
+        <p class="product-desc">Hệ nhôm quốc dân cho công trình.</p>
+      </div>
+      <!-- 6 -->
+      <div class="anim-section product-card" data-index="5">
+        <div class="product-card-top"><div class="product-icon">🏙️</div></div>
+        <h3 class="product-title">Hệ mặt dựng - tường kính Fravi CW</h3>
+        <p class="product-desc">Giải pháp mặt dựng tòa nhà hiện đại.</p>
+      </div>
+      <!-- 7 -->
+      <div class="anim-section product-card" data-index="6">
+        <div class="product-card-top"><div class="product-icon">☀️</div></div>
+        <h3 class="product-title">Hệ lam chắn nắng và lam trang trí</h3>
+        <p class="product-desc">Tối ưu ánh sáng và tạo điểm nhấn.</p>
+      </div>
+      <!-- 8 -->
+      <div class="anim-section product-card" data-index="7">
+        <div class="product-card-top"><div class="product-icon">⚙️</div></div>
+        <h3 class="product-title">Nhôm công nghiệp</h3>
+        <p class="product-desc">PK Panel, Băng Tải, PK Solar, ống cột đèn.</p>
+      </div>
+      <!-- 9 -->
+      <div class="anim-section product-card" data-index="8">
+        <div class="product-card-top"><div class="product-icon">🛋️</div></div>
+        <h3 class="product-title">Nhôm nội thất và nhôm trang trí</h3>
+        <p class="product-desc">Chấn song, lan can tinh tế.</p>
+      </div>
+      <!-- 10 -->
+      <div class="anim-section product-card" data-index="9">
+        <div class="product-card-top"><div class="product-icon">📦</div></div>
+        <h3 class="product-title">Sản phẩm thông dụng khác</h3>
+        <p class="product-desc">Đáp ứng mọi yêu cầu kỹ thuật đa dạng.</p>
+      </div>
+    </div>
+
+    <div class="anim-section text-center margin-top-48">
+      <button class="btn-primary" onclick="smoothScrollTo('#contact')">Nhận tư vấn báo giá</button>
+    </div>
+  </div>
+</section>
+
+  <!-- TECHNOLOGY SECTION -->
+  <section id="technology" class="tech-section">
+    <div class="container-1200">
+      <div class="anim-section section-header">
+        <div class="section-tag tech-tag">Công nghệ</div>
+        <h2 class="section-title text-white">Quy trình sản xuất<br>đẳng cấp thế giới</h2>
+      </div>
+
+      <div class="tech-flex">
+        <div class="anim-section tech-card-wrap">
+          <div class="tech-card">
+            <div class="tech-num num-gold">01</div>
+            <h3 class="tech-card-title">Nguyên liệu đầu vào</h3>
+            <p class="tech-card-desc">Nhôm thỏi nguyên chất nhập khẩu, kiểm tra thành phần hóa học theo tiêu chuẩn EN573-3.</p>
+          </div>
+        </div>
+        <div class="anim-section tech-card-wrap">
+          <div class="tech-card">
+            <div class="tech-num num-blue">02</div>
+            <h3 class="tech-card-title">Đùn ép định hình</h3>
+            <p class="tech-card-desc">Máy đùn ép 3.600 tấn — 4.500 tấn lực, tạo hình thanh nhôm với độ chính xác ±0.05mm.</p>
+          </div>
+        </div>
+        <div class="anim-section tech-card-wrap">
+          <div class="tech-card">
+            <div class="tech-num num-green">03</div>
+            <h3 class="tech-card-title">Xử lý bề mặt</h3>
+            <p class="tech-card-desc">Anodize, sơn tĩnh điện KCC, sơn phủ nano, sơn vân gỗ — hàng trăm lựa chọn màu sắc.</p>
+          </div>
+        </div>
+        <div class="anim-section tech-card-wrap">
+          <div class="tech-card">
+            <div class="tech-num num-orange">04</div>
+            <h3 class="tech-card-title">Kiểm định chất lượng</h3>
+            <p class="tech-card-desc">Mỗi lô sản phẩm qua kiểm tra cơ tính, chống ăn mòn, màu sắc đạt ISO 9001:2015.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS SECTION -->
+  <section id="projects" class="projects-section-wrap">
+    <div class="container-1200">
+      
+      <div class="anim-section section-header">
+        <div class="section-tag">Dự án tiêu biểu</div>
+        <h2 class="section-title text-dark">Thay đổi diện mạo<br>cho mọi công trình</h2>
+      </div>
+
+      <div class="projects-grid">
+        
+        <div class="anim-section">
+          <div class="project-card">
+            <div class="project-bg bg-gamuda">
+              <div class="project-icon-large">🏙️</div>
+            </div>
+            <div class="proj-overlay"></div>
+            <div class="project-info">
+              <div class="project-tag-sub">Khu đô thị • Hà Nội</div>
+              <div class="project-name">Gamuda City</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="anim-section">
+          <div class="project-card">
+            <div class="project-bg bg-vinfast">
+              <div class="project-icon-large">🏭</div>
+            </div>
+            <div class="proj-overlay"></div>
+            <div class="project-info">
+              <div class="project-tag-sub">Tổ hợp công nghiệp • Hải Phòng</div>
+              <div class="project-name">VinFast Hải Phòng</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="anim-section">
+          <div class="project-card">
+            <div class="project-bg bg-legacy">
+              <div class="project-icon-large">🌿</div>
+            </div>
+            <div class="proj-overlay"></div>
+            <div class="project-info">
+              <div class="project-tag-sub">Khu đô thị sinh thái • Hòa Bình</div>
+              <div class="project-name">Legacy Hill</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="anim-section">
+          <div class="project-card">
+            <div class="project-bg bg-vinhomes">
+              <div class="project-icon-large">🏗️</div>
+            </div>
+            <div class="proj-overlay"></div>
+            <div class="project-info">
+              <div class="project-tag-sub">Chung cư cao tầng • Hà Nội</div>
+              <div class="project-name">Vinhomes Ocean Park</div>
+            </div>
+          </div>
+        </div>
+
+      </div> </div> </section>
+
+  <!-- NEWS SECTION -->
+  <section id="news" class="news-section">
+    <div class="container-1200">
+      <div class="anim-section section-header">
+        <div class="section-tag">Tin tức</div>
+        <h2 class="section-title text-dark">Cập nhật thị trường<br>và giải pháp xây dựng</h2>
+        <p class="section-desc">Tin tức mới nhất về sản phẩm nhôm, công nghệ và các dự án tiêu biểu từ NCA.</p>
+      </div>
+
+      <div class="news-grid">
+        <div class="anim-section news-card">
+          <div class="news-img-placeholder bg-news-1">📢</div>
+          <div class="news-body">
+            <div class="news-meta">
+              <div class="news-date">04/2026</div>
+              <div class="news-category">Tin ngành</div>
+            </div>
+            <div class="news-title">NCA nâng tầm chất lượng nguyên liệu đầu vào</div>
+            <div class="news-readmore">Xem chi tiết →</div>
+          </div>
+        </div>
+        <div class="anim-section news-card">
+          <div class="news-img-placeholder bg-news-2">🏗️</div>
+          <div class="news-body">
+            <div class="news-meta">
+              <div class="news-date">03/2026</div>
+              <div class="news-category">Dự án</div>
+            </div>
+            <div class="news-title">Gamuda City và giải pháp nhôm tiêu chuẩn EU</div>
+            <div class="news-readmore">Xem chi tiết →</div>
+          </div>
+        </div>
+        <div class="anim-section news-card">
+          <div class="news-img-placeholder bg-news-3">🔧</div>
+          <div class="news-body">
+            <div class="news-meta">
+              <div class="news-date">02/2026</div>
+              <div class="news-category">Công nghệ</div>
+            </div>
+            <div class="news-title">Quy trình xử lý bề mặt nhôm đạt chuẩn ISO</div>
+            <div class="news-readmore">Xem chi tiết →</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+ <!-- =========================
+     CONTACT SECTION
+========================= -->
+
+<section id="contact" class="contact-section">
+
+    <div class="container-1200">
+
+        <div class="contact-header">
+
+            <div class="section-tag">
+                Liên hệ
+            </div>
+
+            <h2 class="section-title contact-title">
+                Nhận báo giá và tư vấn miễn phí
+            </h2>
+
+            <p class="section-desc">
+                Hãy gọi ngay hoặc gửi yêu cầu để đội ngũ NCA hỗ trợ nhanh chóng,
+                chính xác và phù hợp nhất với nhu cầu của bạn.
+            </p>
+
+        </div>
+
+        <div class="contact-grid">
+
+            <!-- Thông tin liên hệ -->
+            <div class="contact-card">
+
+                <h3 class="contact-card-title">
+                    Thông tin liên hệ
+                </h3>
+
+                <p class="contact-card-desc">
+                    NCA Aluminium luôn sẵn sàng đồng hành cùng khách hàng
+                    trong mọi dự án dân dụng, thương mại và công nghiệp.
+                </p>
+
+                <div class="info-item">
+
+                    <div class="info-icon">📞</div>
+
+                    <div>
+                        <div class="info-label">Hotline</div>
+                        <div class="info-value">
+                            0964 728 822
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="info-item">
+
+                    <div class="info-icon">✉️</div>
+
+                    <div>
+                        <div class="info-label">Email</div>
+                        <div class="info-value">
+                            nhomnca@gmail.com
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="info-item">
+
+                    <div class="info-icon">📍</div>
+
+                    <div>
+                        <div class="info-label">Địa chỉ</div>
+                        <div class="info-value">
+                            Trâu Quỳ, Gia Lâm, Hà Nội
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Form -->
+            <div class="contact-form">
+
+                <h3 class="form-title">
+                    Gửi yêu cầu tư vấn
+                </h3>
+
+                <form id="contact-form">
+
+                    <div class="form-group">
+                        <label>Họ và tên</label>
+                        <input
+                            type="text"
+                            class="input-field"
+                            placeholder="Nhập họ và tên"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Email</label>
+                        <input
+                            type="email"
+                            class="input-field"
+                            placeholder="Nhập email"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Số điện thoại</label>
+                        <input
+                            type="tel"
+                            class="input-field"
+                            placeholder="Nhập số điện thoại"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Nội dung</label>
+                        <textarea
+                            class="input-field"
+                            rows="5"
+                            placeholder="Mô tả nhu cầu của bạn"
+                            required></textarea>
+                    </div>
+
+                    <button
+                        type="submit"
+                        class="btn-primary contact-btn">
+
+                        Gửi yêu cầu
+
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+  <footer class="footer">
+    <div class="container-1200">
+
+      <div class="footer-grid">
+
+        <!-- Cột 1 -->
+        <div class="footer-brand">
+          <img src="./img/nca_logo.png" alt="NCA Logo" class="footer-logo-img">
+
+          <h3 class="footer-links-title">NCA Aluminium</h3>
+
+          <p class="footer-brand-desc">
+            Thương hiệu Nhôm Châu Âu với hơn 8 năm kinh nghiệm trong lĩnh vực
+            sản xuất và cung cấp giải pháp nhôm xây dựng chất lượng cao.
+          </p>
+        </div>
+
+        <!-- Cột 2 -->
+        <div>
+          <h3 class="footer-links-title">Sản phẩm</h3>
+
+          <div class="footer-link-item">
+            <a href="#products">Hệ nhôm XF 55 - 87 - 93</a>
+          </div>
+
+          <div class="footer-link-item">
+            <a href="#products">Hệ nhôm Việt Pháp</a>
+          </div>
+
+          <div class="footer-link-item">
+            <a href="#products">Mặt dựng Fravi CW</a>
+          </div>
+
+          <div class="footer-link-item">
+            <a href="#products">Nhôm công nghiệp</a>
+          </div>
+        </div>
+
+        <!-- Cột 3 -->
+        <div>
+          <h3 class="footer-links-title">Liên hệ</h3>
+
+          <div class="footer-link-item">
+            📞 0964 728 822
+          </div>
+
+          <div class="footer-link-item">
+            ✉️ nhomnca@gmail.com
+          </div>
+
+          <div class="footer-link-item">
+            📍 Trâu Quỳ, Gia Lâm, Hà Nội
+          </div>
+        </div>
+
+        <!-- Cột 4 -->
+        <div>
+          <h3 class="footer-links-title">Vị trí nhà máy</h3>
+
+          <div class="footer-map-box">
+            <iframe
+              src="https://maps.google.com/maps?q=Tr%C3%A2u%20Qu%E1%BB%B3,%20Gia%20L%C3%A2m,%20H%C3%A0%20N%E1%BB%99i&output=embed"
+              loading="lazy">
+            </iframe>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        <p>
+          © 2026 NCA Aluminium. All Rights Reserved.
+        </p>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- FLOATING BUTTON -->
+  <a href="tel:0964728822" class="floating-hotline" aria-label="Gọi hotline">
+    <span>📞</span>
+  </a>
+</body>
+
+</html>
